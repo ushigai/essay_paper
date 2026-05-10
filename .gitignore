@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Private study logs
+logs/*.private.md
+logs/*_answer.md
+logs/*_answers.md
+
+# Temporary files
+*.tmp
+*.bak
